@@ -16,3 +16,4 @@ subtitle: "GT 1000: First-Year Seminar, Physics"
 | 7 | Oct. 9 | LaTeX and Overleaf | [Open slides](lecture-07.qmd){target="_blank"} |
 | 8 | Oct. 16 | Online Presence; Physics\@Tech talk | [Open slides](lecture-08.qmd){target="_blank"} |
 | 9 | Oct. 23 | Advising and Spring Registration; Physics\@Tech talk | [Open slides](lecture-09.qmd){target="_blank"} |
+| 13 | Nov. 20 | Scientific Ethics (Team Leader talk); Good Practice in Science | [Open slides](lecture-13.qmd){target="_blank"} |

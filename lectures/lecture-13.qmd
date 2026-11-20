@@ -1,0 +1,180 @@
+---
+title: "Good Practice in Science"
+subtitle: "GT 1000 &middot; Lecture 13"
+author: "Andrew J. Steinmetz"
+date: "November 20, 2026"
+format:
+  revealjs:
+    theme: [default, gatech-revealjs.css]
+    slide-number: c/t
+    transition: none
+    footer: "GT 1000 &middot; Fall 2026 &middot; Section D03 &middot; Georgia Institute of Technology"
+    width: 1200
+    height: 750
+    auto-stretch: false
+
+---
+
+## Upcoming
+
+| What | When | Points |
+|---|---|---|
+| No class (Thanksgiving) | Nov. 27 | &mdash; |
+| Course wrap-up and in-class reflection | Dec. 4 | &mdash; |
+
+::: {.highlight-box}
+Today Elouan showed what goes wrong in science. These slides are the other side: **habits that keep you out of trouble.**
+:::
+
+::: notes
+This is a short companion to Elouan's Team Leader talk on Scientific Ethics and Integrity; aim
+for about 15 minutes of discussion afterward. Don't repeat Elouan's examples (Rupp, Sch&ouml;n,
+Taleyarkhan, string theory, defense work); build on them. Phase I registration runs through
+Dec. 18, so remind anyone who has not registered yet. The Research Talk Reflection is now an
+in-class reflection on Dec. 4, so there is nothing to submit.
+:::
+
+---
+
+## Good statistics: Millikan's oil drop
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs/e-history.png){fig-align="center" width="100%" fig-alt="Published measurements of the electron charge e from 1913 to 1951, by method (oil drop, X-ray, electron diffraction, review). Millikan's 1913 and 1917 oil-drop values sit near 1.592, well below the modern value of 1.602 times 10 to the minus 19 coulombs; X-ray values from the 1930s cluster near the modern value."}
+:::
+::: {.column width="42%"}
+::: {.nonincremental style="font-size: 0.8em;"}
+- **1913:** Millikan reports $e = (1.592 \pm 0.003) \times 10^{-19}$ C.
+- **Today:** $e = 1.602 \times 10^{-19}$ C, more than **three** of his error bars away.
+- The cause was a **systematic** error: a wrong value for the viscosity of air.
+- His uncertainty counted the scatter in his drops, not the error in his inputs.
+:::
+
+::: {.highlight-box style="font-size: 0.8em;"}
+An error bar is a promise. Make it honest, and include what you *don't* control.
+:::
+:::
+::::
+
+::: {.cite-note}
+Figure: [@scipython_ehistory], CC BY-SA 4.0. Data: [@millikan1913; @feynman1974]
+:::
+
+::: notes
+The gap is (1.602 - 1.592)/0.003, about 3.3 of Millikan's own standard uncertainties. Ask the
+room: which points on the plot do you trust most, and why? (Small error bars are not the same as
+right answers: look at the 1936 B&auml;cklin and Flemberg oil-drop point, which is below Millikan's.)
+Millikan also chose which drops to publish; historians still argue about how much that mattered,
+but the viscosity error dominates. Link to their labs: a lab-report uncertainty should list
+systematic sources (calibration, constants you looked up), not just the standard deviation.
+The figure is from the scipython.com blog (CC BY-SA 4.0), which also links the data file.
+:::
+
+---
+
+## Trust the data wherever it leads
+
+::: {.nonincremental style="font-size: 0.85em;"}
+- After 1913, people who measured a value **far** from Millikan's hunted for mistakes. People who got a value **close** to it stopped looking. The accepted value crept up over twenty years.
+- **Done right:** in 2011, OPERA saw neutrinos arrive 60 ns *faster than light*. They published every check and asked others to find the error: a loose fiber-optic connector.
+- **Blind analysis:** at the LHC, teams build and freeze their analysis on simulation and control data. Only then do they "unblind" the real signal, with no fiddling after.
+:::
+
+::: {.highlight-box}
+"You must not fool yourself &mdash; and you are the easiest person to fool." &mdash; Richard Feynman
+
+Check the results you like **as hard as** the results you don't.
+:::
+
+::: {.cite-note}
+Source: [@feynman1974; @opera2012; @klein2005]
+:::
+
+::: notes
+Feynman tells the Millikan story in his 1974 Caltech commencement address, "Cargo Cult Science."
+The professional fix is **blind analysis**: decide your cuts, fits, and error budget before you
+look at the answer (Klein and Roodman 2005). ATLAS and CMS hid the signal region in their Higgs
+searches until the analysis was frozen. Student version: decide before you take data which
+points you will drop and why, and write it in your notebook. Never delete raw data; if you
+exclude a point, say which one and why in the report. OPERA's 2011 preprint reported
+(v - c)/c = 2.5 x 10^-5; the 2012 JHEP paper, after fixing the fiber connector and a clock
+offset, is consistent with zero.
+Contrast with the cases Elouan showed, where the surprising result was the one that got pushed.
+:::
+
+---
+
+## Cite widely and don't plagiarize
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.nonincremental style="font-size: 0.85em;"}
+- Credit **ideas, data, figures, code, and words**, not just direct quotes.
+- Paraphrasing still needs a citation.
+- Using AI tools? Follow each course's policy and **say how you used them**.
+- Citing generously costs you nothing. It shows you know the field and lets readers check you.
+- Keep sources as you go: a reference manager such as Zotero, plus BibTeX in LaTeX.
+:::
+:::
+::: {.column width="45%"}
+::: {.highlight-box style="font-size: 0.85em;"}
+**Plagiarism** at Georgia Tech: submitting work "wholly or substantially identical" to someone else's without credit. It is an Honor Code violation.
+:::
+
+**When in doubt, cite it.** Then ask your instructor.
+
+Every slide today has a source line. That is the habit.
+:::
+::::
+
+::: {.cite-note}
+Source: [@gt_honor_code; @aps_ethics]
+:::
+
+::: notes
+The Honor Code also covers unauthorized collaboration and false claims of performance; point them
+to the Policy Library page. Point out the oil-drop figure: it is someone else's, licensed CC BY-SA,
+so it is credited on the slide with its license. Same rule for a figure in their Team Project
+slides or a plot borrowed for a lab report. Self-plagiarism (reusing your own old report without
+saying so) is also a problem in most courses. Quick discussion: does a figure you redrew yourself
+from someone else's data need a citation? (Yes: cite the data.)
+:::
+
+---
+
+## Put your name on work you are proud of
+
+::: {.nonincremental style="font-size: 0.85em;"}
+- Your name on a paper, lab report, or homework says: **I did this, I checked it, and I can defend every part of it.**
+- APS: every author should be able to state and vouch for their contribution and agree to the submission. No gift or ghost authors.
+- Elouan's Sch&ouml;n case: co-authors had their names on fabricated papers. That case and one other led APS to expand its ethics guidelines in 2002, including what co-authors owe.
+- Same standard now: your Team Project slides, lab reports, and problem sets.
+:::
+
+::: {.highlight-box}
+If you would not want your name on it, it is not done yet.
+:::
+
+::: {.cite-note}
+Source: [@aps_ethics; @dawson2003]
+:::
+
+::: notes
+The 2002 revision (approved by the APS Council on November 10, 2002) followed two misconduct
+investigations: Sch&ouml;n at Bell Labs and Victor Ninov at Lawrence Berkeley National Laboratory
+(Dawson 2003). Co-author responsibility was one of the hardest issues; APS leaders said a junior
+co-author is not responsible for every part of a paper, but every author must vouch for their own
+contribution. APS limits authorship to those who made a significant contribution to the concept, design,
+execution, or interpretation; others go in the acknowledgments. Talk about authorship and author
+order at the start of a project, not at the end. Close the discussion with: think of one piece of
+work you have turned in this semester. Could you defend every line of it? This is a good segue to
+undergraduate research: when they join a lab, they will be asked to put their name on posters and
+papers, and they should understand the work they sign.
+:::
+
+---
+
+## References {.scrollable}
+
+::: {#refs style="font-size: 0.7em;"}
+:::
